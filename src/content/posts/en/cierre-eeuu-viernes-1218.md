@@ -34,14 +34,14 @@ Dallas, Texas — Dec 18, 2026, 3:41 PM CT
 
 **Asset table:**
 
-| Asset   | Bias vs USD | Strength | Expected vol.           | Drivers                                                            |
-| ------- | ----------- | -------- | ----------------------- | ------------------------------------------------------------------ |
-| DXY     | Firm        | Medium   | n/a                     | 105.91 (approx. -0.15%); Michigan 1-year at 3.5% and yields near 5.0%      |
-| EUR/USD | Bearish     | Medium   | ±43 pips (1 day)        | Approx. 1.0665 (−0.57%); ECB split and soft Eurozone current acct. |
-| GBP/USD | Neutral     | Low      | ±51 pips (1 day)        | 1.2768 (−0.14%); firm UK retail sales offset by weak CBI orders    |
-| USD/JPY | Bullish     | Medium   | ±68 pips (1 day)        | 161.81 (+0.19%); reverses drop from 160.77 with no fixed BoJ pace  |
-| Gold    | Bearish     | Medium   | approx. ±7.4% (30 days) | Approx. $3,655 spot (approx. -1.1%); firm dollar, high yields and risk-on    |
-| Brent   | Mixed       | High     | approx. ±9.7% (30 days) | Approx. $88.15–$90.45 (by contract ⚠️); Hormuz premium intact      |
+| Asset   | Bias vs USD | Strength | Expected vol.           | Drivers                                                                   |
+| ------- | ----------- | -------- | ----------------------- | ------------------------------------------------------------------------- |
+| DXY     | Firm        | Medium   | n/a                     | 105.91 (approx. -0.15%); Michigan 1-year at 3.5% and yields near 5.0%     |
+| EUR/USD | Bearish     | Medium   | ±43 pips (1 day)        | Approx. 1.0665 (−0.57%); ECB split and soft Eurozone current acct.        |
+| GBP/USD | Neutral     | Low      | ±51 pips (1 day)        | 1.2768 (−0.14%); firm UK retail sales offset by weak CBI orders           |
+| USD/JPY | Bullish     | Medium   | ±68 pips (1 day)        | 161.81 (+0.19%); reverses drop from 160.77 with no fixed BoJ pace         |
+| Gold    | Bearish     | Medium   | approx. ±7.4% (30 days) | Approx. $3,655 spot (approx. -1.1%); firm dollar, high yields and risk-on |
+| Brent   | Mixed       | High     | approx. ±9.7% (30 days) | Approx. $88.15–$90.45 (by contract ⚠️); Hormuz premium intact             |
 
 **Risks:**
 

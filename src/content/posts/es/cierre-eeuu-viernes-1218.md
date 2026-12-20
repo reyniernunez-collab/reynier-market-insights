@@ -34,14 +34,14 @@ Dallas, Texas — 18 dic 2026, 15:41 CT
 
 **Tabla por activo:**
 
-| Activo  | Sesgo vs USD | Fuerza | Vol. esperada           | Drivers                                                                 |
-| ------- | ------------ | ------ | ----------------------- | ----------------------------------------------------------------------- |
-| DXY     | Firme        | Media  | n. d.                   | 105,91 (−0,15 % aprox.); Michigan 1 año en 3,5 % y tasas cerca de 5,0 %        |
-| EUR/USD | Bajista      | Media  | ±43 pips (1 día)        | 1,0665 aprox. (−0,57 %); división en el BCE y cuenta corriente débil    |
-| GBP/USD | Neutral      | Baja   | ±51 pips (1 día)        | 1,2768 (−0,14 %); consumo británico firme compensado por pedidos CBI    |
-| USD/JPY | Alcista      | Media  | ±68 pips (1 día)        | 161,81 (+0,19 %); revierte caída desde 160,77 sin guía fija de la BoJ   |
+| Activo  | Sesgo vs USD | Fuerza | Vol. esperada           | Drivers                                                                            |
+| ------- | ------------ | ------ | ----------------------- | ---------------------------------------------------------------------------------- |
+| DXY     | Firme        | Media  | n. d.                   | 105,91 (−0,15 % aprox.); Michigan 1 año en 3,5 % y tasas cerca de 5,0 %            |
+| EUR/USD | Bajista      | Media  | ±43 pips (1 día)        | 1,0665 aprox. (−0,57 %); división en el BCE y cuenta corriente débil               |
+| GBP/USD | Neutral      | Baja   | ±51 pips (1 día)        | 1,2768 (−0,14 %); consumo británico firme compensado por pedidos CBI               |
+| USD/JPY | Alcista      | Media  | ±68 pips (1 día)        | 161,81 (+0,19 %); revierte caída desde 160,77 sin guía fija de la BoJ              |
 | Oro     | Bajista      | Media  | aprox. ±7,4 % (30 días) | 3.655 $ aprox. spot (−1,1 % aprox.); dólar firme, tasas altas y apetito por riesgo |
-| Brent   | Mixto        | Alta   | aprox. ±9,7 % (30 días) | 88,15 $ a 90,45 $ aprox. (según contrato ⚠️); prima en Ormuz vigente    |
+| Brent   | Mixto        | Alta   | aprox. ±9,7 % (30 días) | 88,15 $ a 90,45 $ aprox. (según contrato ⚠️); prima en Ormuz vigente               |
 
 **Riesgos:**
 
