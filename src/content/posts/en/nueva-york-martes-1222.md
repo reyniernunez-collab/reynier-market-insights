@@ -38,7 +38,7 @@ Dallas, Texas — Dec 22, 2026, 15:46 CT
 | Dollar index     | Neutral           | Low      | —                       | Little changed; consumer confidence at 92.2; COT longs at 84 |
 | EUR/USD          | Mildly bullish    | Low      | ±1.8%                   | Edges up to 1.0703 as dollar stalls; ECB Feb hold at 89%     |
 | GBP/USD          | Neutral           | Low      | ±1.8%                   | Near 1.2794; sterling COT longs crowded at 98                |
-| USD/JPY          | Neutral           | Low      | ±1.7%                   | Flat around 161.70 ahead of Ueda on Thursday 24                |
+| USD/JPY          | Neutral           | Low      | ±1.7%                   | Flat around 161.70 ahead of Ueda on Thursday 24              |
 | Nasdaq 100       | Bearish (session) | Medium   | —                       | China chip export bill; Nvidia −4.6%; ASML shortage warning  |
 | US 10-year yield | Higher (yield)    | Medium   | —                       | Firm at 5.01% as rebounding oil rekindles inflation concerns |
 
