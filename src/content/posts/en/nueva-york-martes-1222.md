@@ -28,7 +28,7 @@ Dallas, Texas — Dec 22, 2026, 15:46 CT
 
 - **Fed (January):** hike priced at 83%.
 - **ECB (February):** hold priced at 89%; March prices a 57% hike.
-- **BoJ (January):** hold priced at 92% (March 62% hike ⚠️; Ueda speaks Wednesday 23).
+- **BoJ (January):** hold priced at 92% (March 62% hike ⚠️; Ueda speaks Thursday 24 in Tokyo, official time undecided).
 - **BoC (January):** hold priced at 82%.
 
 **Asset table:**
@@ -38,14 +38,14 @@ Dallas, Texas — Dec 22, 2026, 15:46 CT
 | Dollar index     | Neutral           | Low      | —                       | Little changed; consumer confidence at 92.2; COT longs at 84 |
 | EUR/USD          | Mildly bullish    | Low      | ±1.8%                   | Edges up to 1.0703 as dollar stalls; ECB Feb hold at 89%     |
 | GBP/USD          | Neutral           | Low      | ±1.8%                   | Near 1.2794; sterling COT longs crowded at 98                |
-| USD/JPY          | Neutral           | Low      | ±1.7%                   | Flat around 161.70 ahead of Ueda on Wednesday                |
+| USD/JPY          | Neutral           | Low      | ±1.7%                   | Flat around 161.70 ahead of Ueda on Thursday 24                |
 | Nasdaq 100       | Bearish (session) | Medium   | —                       | China chip export bill; Nvidia −4.6%; ASML shortage warning  |
 | US 10-year yield | Higher (yield)    | Medium   | —                       | Firm at 5.01% as rebounding oil rekindles inflation concerns |
 
 **Risks:**
 
 1. **US PCE and GDP (Wednesday 23, 07:30 CT):** with a January Fed hike 83% priced, an inflation surprise can reprice the dollar and Treasury yields.
-2. **Ueda speech (Wednesday 23, 19:05 CT):** key for USD/JPY near 161.70 after recent pressure in long-end Japanese government bonds.
+2. **Ueda speech (Thursday 24 in Tokyo, official time undecided per the BoJ):** key for USD/JPY near 161.70 after recent pressure in long-end Japanese government bonds.
 3. **Chip retaliation:** a response from Beijing or further equipment restrictions could extend selling across semiconductors and supply chains.
 4. **Crude and holiday liquidity:** another leg higher in oil would keep yields above 5%, with thin volumes ahead of Thursday's early US close and Friday's holiday.
 

@@ -28,7 +28,7 @@ Dallas, Texas — 22 Dic 2026, 15:46 CT
 
 - **Fed (enero):** alza descontada en 83 %.
 - **BCE (febrero):** pausa descontada en 89 %; marzo descuenta 57 % de alza.
-- **BoJ (enero):** mantener descontado en 92 % (marzo 62 % de alza ⚠️; Ueda habla el miércoles 23).
+- **BoJ (enero):** mantener descontado en 92 % (marzo 62 % de alza ⚠️; Ueda habla el jueves 24 en Tokio, hora oficial sin decidir).
 - **BoC (enero):** pausa descontada en 82 %.
 
 **Tabla por activo:**
@@ -38,14 +38,14 @@ Dallas, Texas — 22 Dic 2026, 15:46 CT
 | Índice del dólar     | Neutral          | Baja   | —                       | Casi sin cambios; confianza del consumidor en 92,2; COT largo 84  |
 | EUR/USD              | Alcista leve     | Baja   | ±1,8 %                  | Avanza a 1,0703 con dólar plano; pausa del BCE en febrero al 89 % |
 | GBP/USD              | Neutral          | Baja   | ±1,8 %                  | Cerca de 1,2794; COT largo en libra saturado en 98                |
-| USD/JPY              | Neutral          | Baja   | ±1,7 %                  | Plano en 161,70 a la espera de Ueda el miércoles                  |
+| USD/JPY              | Neutral          | Baja   | ±1,7 %                  | Plano en 161,70 a la espera de Ueda el jueves 24                  |
 | Nasdaq 100           | Bajista (sesión) | Media  | —                       | Ley de control de chips a China; Nvidia −4,6 %; aviso de ASML     |
 | Bono EE. UU. 10 años | Alcista (rend.)  | Media  | —                       | Firme en 5,01 % por rebote del petróleo y presión inflacionista   |
 
 **Riesgos:**
 
 1. **PCE y PIB de EE. UU. (miércoles 23, 07:30 CT):** con la subida de enero de la Fed descontada al 83 %, un dato de inflación fuera de consenso puede mover al dólar y los bonos.
-2. **Discurso de Ueda (miércoles 23, 19:05 CT):** clave para el yen cerca de 161,70 tras la presión reciente en los tramos largos de deuda japonesa.
+2. **Discurso de Ueda (jueves 24 en Tokio, hora oficial sin decidir según el BoJ):** clave para el yen cerca de 161,70 tras la presión reciente en los tramos largos de deuda japonesa.
 3. **Represalias por chips:** una respuesta de Pekín o nuevas trabas a equipos de semiconductores pueden prolongar el castigo en tecnología y cadena de suministro.
 4. **Petróleo y liquidez navideña:** un nuevo repunte del crudo reforzaría los rendimientos sobre 5 %, en una semana con cierre anticipado el jueves 24 y festivo el viernes 25.
 
