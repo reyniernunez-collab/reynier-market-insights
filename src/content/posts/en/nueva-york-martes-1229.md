@@ -16,14 +16,18 @@ Dallas, Texas — Dec 29, 2026, 15:37 CT
 
 **Executive summary:** New York closed lower in light trading while bond yields rose. Investors worry that the US will impose stricter rules on AI model developers over cybersecurity risks, particularly after an intruder took copies of Gemini code from Google; Alphabet was the weakest of the megacap tech stocks. Chipmakers also fell, as investors question whether heavy AI spending will generate enough returns, especially with the Fed leaning toward further rate increases. The S&P 500 formed a bearish crossover, with its 50-day average dropping below its 200-day average.
 
-**Key levels (ETFs and Alphabet at the New York close; others, morning data, 06:36 CT):**
+**Key levels (New York close; FX and yields, New York session):**
 
 - **SPY (S&P 500 ETF):** $736.25 · bearish (−0.32%; S&P 500 bearish moving-average crossover)
 - **QQQ (Nasdaq 100 ETF):** $674.69 · bearish (−0.59%; pressure on chipmakers)
-- **Alphabet (GOOGL):** $285.49 · bearish (−1.61%; Gemini code stolen)
-- **US 10-year:** 5.087% · already above 5% in the morning; yields kept rising
-- **DXY:** 106.42 · firm but range-bound; crowded long positions
-- **EUR/USD:** 1.0673 · near the morning low of 1.0662, its lowest since March 2025
+- **Alphabet (GOOGL):** $285.55 · bearish (−1.59%; Gemini code stolen)
+- **Indices:** S&P 500 7,393.40 (−0.34%); Nasdaq Composite 24,936.33 (−0.61%); Dow 50,455.94 (−0.05%)
+- **Spot gold:** approx. $3,542/oz (approx. −1.7%)
+- **USD/JPY:** approx. 162.75 · essentially flat
+- **US 10-year:** approx. 5.07% at the session close (intraday high 5.105%); above 5%
+- **DXY:** approx. 106.79 (approx. +0.4%) · highest since March 2025; crowded long positions
+- **EUR/USD:** approx. 1.0623 (−0.42%) · new 2026 low in New York, its lowest since March 2025
+- **Data of the day:** Case-Shiller 20-city +2.4% year over year in October; FHFA −0.6% month over month; weak 7-year note auction: $44bn at 4.985%, bid-to-cover 2.30
 
 **Central banks (morning readings):**
 
