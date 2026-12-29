@@ -16,14 +16,18 @@ Dallas, Texas — 29 dic 2026, 15:37 CT
 
 **Resumen ejecutivo:** Nueva York cerró a la baja con poco volumen, mientras subían los rendimientos de los bonos. El mercado teme que EE. UU. endurezca las reglas para los desarrolladores de modelos de IA por los riesgos de ciberseguridad, sobre todo después de que un intruso sustrajera de Google copias de código de Gemini; Alphabet encabezó las caídas entre las grandes tecnológicas. Los fabricantes de chips también perdieron terreno: los inversores dudan de que la fuerte inversión en IA genere retornos suficientes, sobre todo con una Fed inclinada a seguir subiendo las tasas. El S&P 500 registró un cruce bajista: su media de 50 días quedó por debajo de la de 200.
 
-**Niveles clave (ETF y Alphabet al cierre de Nueva York; resto, datos de la mañana, 06:36 CT):**
+**Niveles clave (cierre de Nueva York; divisas y rendimientos, sesión de Nueva York):**
 
 - **SPY (ETF del S&P 500):** 736,25 $ · bajista (−0,32 %; el S&P 500 con cruce bajista de medias)
 - **QQQ (ETF del Nasdaq 100):** 674,69 $ · bajista (−0,59 %; presión sobre los chips)
-- **Alphabet (GOOGL):** 285,49 $ · bajista (−1,61 %; robo de código de Gemini)
-- **10 años EE. UU.:** 5,087 % · sobre 5 % desde la mañana; los rendimientos siguieron al alza
-- **DXY:** 106,42 · firme pero en rango; posiciones largas saturadas
-- **EUR/USD:** 1,0673 · cerca del mínimo matinal de 1,0662, el más bajo desde marzo de 2025
+- **Alphabet (GOOGL):** 285,55 $ · bajista (−1,59 %; robo de código de Gemini)
+- **Índices:** S&P 500 7.393,40 (−0,34 %); Nasdaq Composite 24.936,33 (−0,61 %); Dow 50.455,94 (−0,05 %)
+- **Oro spot:** aprox. 3.542 $/oz (−1,7 % aprox.)
+- **USD/JPY:** 162,75 aprox. · prácticamente plano
+- **10 años EE. UU.:** aprox. 5,07 % al cierre de la sesión (máximo intradía 5,105 %); sobre 5 %
+- **DXY:** aprox. 106,79 (+0,4 % aprox.) · máximo desde marzo de 2025; posiciones largas saturadas
+- **EUR/USD:** 1,0623 aprox. (−0,42 %) · nuevo mínimo de 2026 en Nueva York, el más bajo desde marzo de 2025
+- **Datos del día:** Case-Shiller 20 ciudades +2,4 % interanual en octubre; FHFA −0,6 % mensual; subasta de notas a 7 años débil: 44.000 M$ al 4,985 %, bid-to-cover 2,30
 
 **Bancos centrales (lecturas de la mañana):**
 
