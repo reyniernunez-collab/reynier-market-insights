@@ -1,6 +1,6 @@
 ---
 title: "New York, Wednesday: Fed minutes back more hikes, chipmakers drag Wall Street lower and the euro hits 1.06"
-description: "New York close: Fed minutes support further rate hikes, Nvidia leads a chip selloff and the dollar heads for its best year since 2024."
+description: "New York close: Fed minutes support further rate hikes, Nvidia leads a chip selloff and the dollar heads for its best year since 2015."
 pubDatetime: 2026-12-30T15:45:00-06:00
 tags:
   - new-york
@@ -14,7 +14,7 @@ tags:
 
 Dallas, Texas — Dec 30, 2026, 15:45 CT
 
-**Executive summary:** New York closed lower for a second day. Minutes from the December meeting showed unanimous support for the rate hike and that nearly all members expect further increases under their baseline outlook, a hawkish tone that left little room to trim what is priced for January. Chipmakers again led the decline (Nvidia −2.5%) amid concerns over possible limits on China's access to advanced AI chips and cybersecurity. The dollar strengthened and is on track for its best year since 2024; the euro touched 1.06, its lowest since March 2025. The 10-year yield held around 5.06% and Brent fell more than 2%.
+**Executive summary:** New York closed lower for a third day. Minutes from the December meeting showed unanimous support for the rate hike and that nearly all members expect further increases under their baseline outlook, a hawkish tone that left little room to trim what is priced for January. Chipmakers again led the decline (Nvidia −2.5%) amid concerns over possible limits on China's access to advanced AI chips and cybersecurity. The dollar strengthened and is on track for its best year since 2015; the euro touched 1.06, its lowest since March 2025. The 10-year yield held around 5.06% and Brent fell more than 2%.
 
 **Key levels (stocks at the New York close; FX approx. 3:45 PM CT):**
 
