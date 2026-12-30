@@ -1,6 +1,6 @@
 ---
 title: "Nueva York, miércoles: las actas de la Fed respaldan más alzas, los chips arrastran a Wall Street y el euro marca 1,06"
-description: "Cierre de Nueva York: las actas de la Fed apoyan más subidas de tasas, Nvidia lidera la caída de los chips y el dólar se encamina a su mejor año desde 2024."
+description: "Cierre de Nueva York: las actas de la Fed apoyan más subidas de tasas, Nvidia lidera la caída de los chips y el dólar se encamina a su mejor año desde 2015."
 pubDatetime: 2026-12-30T15:45:00-06:00
 tags:
   - nueva-york
@@ -14,7 +14,7 @@ tags:
 
 Dallas, Texas — 30 dic 2026, 15:45 CT
 
-**Resumen ejecutivo:** Nueva York cerró a la baja por segundo día. Las actas de la reunión de diciembre mostraron un apoyo unánime a la subida de tasas y que casi todos los miembros prevén más alzas en su escenario base, un tono duro que dejó poco espacio para recortar lo descontado para enero. Los semiconductores volvieron a liderar las caídas (Nvidia −2,5 %), en medio de dudas sobre posibles límites al acceso de China a chips avanzados de IA y la ciberseguridad. El dólar se fortaleció y va camino de su mejor año desde 2024; el euro tocó 1,06, su nivel más bajo desde marzo de 2025. El 10 años se mantuvo en torno al 5,06 % y el Brent cayó más de 2 %.
+**Resumen ejecutivo:** Nueva York cerró a la baja por tercer día. Las actas de la reunión de diciembre mostraron un apoyo unánime a la subida de tasas y que casi todos los miembros prevén más alzas en su escenario base, un tono duro que dejó poco espacio para recortar lo descontado para enero. Los semiconductores volvieron a liderar las caídas (Nvidia −2,5 %), en medio de dudas sobre posibles límites al acceso de China a chips avanzados de IA y la ciberseguridad. El dólar se fortaleció y va camino de su mejor año desde 2015; el euro tocó 1,06, su nivel más bajo desde marzo de 2025. El 10 años se mantuvo en torno al 5,06 % y el Brent cayó más de 2 %.
 
 **Niveles clave (acciones al cierre de Nueva York; divisas aprox. a las 15:45 CT):**
 
